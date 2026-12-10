@@ -11,7 +11,7 @@ export function BrandMark({ className }: { className?: string }) {
   return (
     <span className={cn("o-gw-lockup", className)}>
       <img src="/android-chrome-192x192.png" alt="" />
-      EveryApp
+      AAA Digital
     </span>
   );
 }
