@@ -32,28 +32,28 @@ export interface FeaturedApp {
 export const FEATURED_APPS: readonly FeaturedApp[] = [
   {
     id: "openseo",
-    name: "OpenSEO",
+    name: "AAA SEO",
     line: "Keyword research, rank tracking and site audits.",
     repo: `${FEATURED_APPS_OWNER}/open-seo`,
     needs: ["An OpenRouter key", "A DataForSEO key or a treg token"],
   },
   {
     id: "crm",
-    name: "OpenCRM",
-    line: "A simple CRM.",
+    name: "AAA CRM",
+    line: "Companies, contacts and deals, with mail and meetings filed on them.",
     repo: `${FEATURED_APPS_OWNER}/open-crm`,
     needs: [],
   },
   {
     id: "analytics",
-    name: "OpenAnalytics",
+    name: "AAA Analytics",
     line: "Web analytics without cookies.",
     repo: `${FEATURED_APPS_OWNER}/open-analytics`,
     needs: [],
   },
   {
     id: "openmail",
-    name: "OpenMail",
+    name: "AAA Mail",
     line: "An email inbox with an AI assistant.",
     repo: `${FEATURED_APPS_OWNER}/open-mail`,
     needs: [
